@@ -1,5 +1,5 @@
 <p align="center">
-  <h1 align="center">oyokoh</h1>
+  <h1 align="center">Okoh Christy Oyiwodu</h1>
   <h3 align="center">Software Developer | Aspiring AI Engineer</h3>
 </p>
 
