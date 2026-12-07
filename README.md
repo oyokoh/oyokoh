@@ -4,10 +4,10 @@
 </p>
 
 <p align="center">
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:okohchristy97@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
+  <a href="https://www.linkedin.com/in/christy-okoh">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/oyokoh">
@@ -35,7 +35,7 @@ I'm a software developer passionate about building useful products and learning 
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,javascript,html,css,git,github,vscode,linux,bash&perline=6" />
+  <img src="https://skillicons.dev/icons?i=python,go,javascript,html,css,git,github,vscode,linux,bash&perline=6" />
 </p>
 
 ---
@@ -43,7 +43,7 @@ I'm a software developer passionate about building useful products and learning 
 ## 🚀 Currently Exploring
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,git,github,linux,vscode&perline=5" />
+  <img src="https://skillicons.dev/icons?i=python,go,git,github,linux,vscode&perline=5" />
 </p>
 
 ---
@@ -52,9 +52,9 @@ I'm a software developer passionate about building useful products and learning 
 
 | Project | Description |
 |---|---|
-| [Project One](https://github.com/oyokoh/PROJECT_ONE) | A short description of your first project |
-| [Project Two](https://github.com/oyokoh/PROJECT_TWO) | A short description of your second project |
-| [Project Three](https://github.com/oyokoh/PROJECT_THREE) | A short description of your third project |
+| [CampusFlow](https://github.com/oyokoh/campus_flow) | A Python CLI tool for managing campus IT support tickets, assignments, priorities, and reports. |
+| [Go Reloaded](https://github.com/oyokoh/go-reloaded) | A Go text auto-correction tool that handles conversions, capitalization, punctuation, and articles. |
+| [The Digital Translator](https://github.com/oyokoh/breakfast_assistant) | A Python project exploring how real-world processes can be represented as precise instructions, algorithms, and programs. |
 
 ---
 
@@ -74,11 +74,11 @@ I'm a software developer passionate about building useful products and learning 
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:okohchristy97@gmail.com">
     <img src="https://img.shields.io/badge/Email-Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-oyokoh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <a href="https://www.linkedin.com/in/christy-okoh">
+    <img src="https://img.shields.io/badge/LinkedIn-Christy%20Okoh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/oyokoh">
     <img src="https://img.shields.io/badge/GitHub-oyokoh-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
